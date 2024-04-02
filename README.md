@@ -1,6 +1,6 @@
 # BVAmpModel
 This project is part the coding assignment for the elective course Image Processing and Machine Learning (WiSe 23/24).
-The goal is to evaluate the effect of changing hyperparameters for a sequential net as proposed in [Real-Time Guitar Amplifier Emulation with Deep Learning](https://www.mdpi.com/2076-3417/10/3/766) and implemented in [GuitarLSTM](https://github.com/GuitarML/GuitarLSTM).
+The goal is to evaluate the effect of changing hyperparameters for a sequential neural network as proposed in [Real-Time Guitar Amplifier Emulation with Deep Learning](https://www.mdpi.com/2076-3417/10/3/766) and implemented in [GuitarLSTM](https://github.com/GuitarML/GuitarLSTM).
 
 For detailed information please read the associated report (docs/report.pdf).
 
@@ -18,7 +18,7 @@ python3 source/run_eval.py path/to/input_traing_data.wav path/to/output_traing_d
 ```
 
 The output should look similar to the image shown below.
-![Output of run_eval.py](media/run_eval_ouput.pngrun_eval_output.png "Output of the evaluation run.")
+![Output of run_eval.py](media/run_eval_ouput.png "Output of the evaluation run.")
 
 ## Plotting your results
 Once the evaluation run is completed and your results saved you can plot them with **plot_eval.py**.

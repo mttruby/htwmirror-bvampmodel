@@ -5,7 +5,7 @@ The goal is to evaluate the effect of changing hyperparameters for a sequential 
 For detailed information please read the associated report (docs/report.pdf).
 
 ## Setting up your virtual environment
-Some packages are required in order to run the evaluation. Those packages consist of tensorflow, scipy, matplotlib and pandas.
+Some packages are required in order to run the evaluation. Those packages consist of tensorflow, scipy, matplotlib, pandas and h5py.
 Using the **requirements.txt** as follows should suffice to install all of them properly.
 ```
 pip install -r requirements.txt

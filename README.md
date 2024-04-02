@@ -6,8 +6,12 @@ For detailed information please read the associated report (docs/report.pdf).
 
 ## Setting up your virtual environment
 Some packages are required in order to run the evaluation. Those packages consist of tensorflow, scipy, matplotlib, pandas and h5py.
-Using the **requirements.txt** as follows should suffice to install all of them properly.
+Ideally you should set up a virtual environment using pip or conda. In this example I will show the process using pip. I used Python3.6.8, but
+any version up to at least Python3.9 should work.
+Using the **requirements.txt** as follows should suffice to install all of the requirements properly.
 ```
+python3 -m pip venv your_venv
+source your_venv/bin/activate
 pip install -r requirements.txt
 ```
 

@@ -29,3 +29,5 @@ Once the evaluation run is completed and your results saved you can plot them wi
 ```
 python3 source/plot_eval.py path/to/your_result.csv
 ```
+
+Afterwards your plots should appear in **eval/plot/**.

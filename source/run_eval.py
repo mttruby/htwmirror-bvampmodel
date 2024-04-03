@@ -107,10 +107,10 @@ def create_model(hyperparameters: dict, trainingparameters: dict):
     return model
 
 def train_model(args, model, trainingparameters: dict):
-    """"Train a given model and return it, as well as it's history object.
+    """Train a given model and return it, as well as it's history object.
 
         Args:
-            args (argparse.ArgumentParser(): The argument parser containing the parsed arguments for in and out .wav files.
+            args (argparse.ArgumentParser): The argument parser containing the parsed arguments for in and out .wav files.
             model (tensorflow.keras.Sequential): The compiled model that needs to be trained.                
             trainingparameters (dict): The training parameters for the Model, which are batch size, test size (for cross validation)
 
@@ -177,7 +177,6 @@ def main():
         "test_size": 0.2,
         "epochs": 1,
         "input_size": 50,
-        "split_data": 1
     }
 
     # the base hyperparameter configuration
@@ -193,10 +192,10 @@ def main():
 
     # the parameter values to be evaluated
     param_lists = {
-        "kernel_size": [11,12,13],
-        "conv1d_strides": [8,12,16],
-        "conv1d_filters": [24,36,48],
-        "hidden_units": [64, 96, 128]
+        "kernel_size": [11],#,12,13],
+        "conv1d_strides": [8],#,12,16],
+        "conv1d_filters": [24],#,36,48],
+        "hidden_units": [64],#, 96, 128]
     }
 
     # we will append the hyperparameter configurations here as dictionaries
@@ -217,7 +216,6 @@ def main():
             
             hyperparameters_configs.append(tmp)
             model_count += 1
-            print(tmp["conv1d_filters"])
     
             if not os.path.exists(f"models/{name}"):
                 os.makedirs(f"models/{name}")

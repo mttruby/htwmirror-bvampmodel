@@ -17,8 +17,8 @@ if __name__ == "__main__":
     else:
         print("Unsure which function was replicated.")
 
-    # unfortunately a little computation (col_count*n:col_count*n+n ) is required to find the right rows for plotting
-    # due to the developers shortsightedness when creating the evaluation algorithm
+    # unfortunately a little computation (col_count*n:col_count*n+n) is required to find the right rows for plotting
+    # due to the developers shortsightedness
     n = 3
     col_count = 0
     for col in df.columns[-7:-3]:
@@ -32,4 +32,4 @@ if __name__ == "__main__":
         plt.title(f"loss as a function of {xtitle}")
         col_count += 1
         
-        plt.savefig(f"eval/example/plot/eval_{modelled_function}_{col}.png")
+        plt.savefig(f"eval/plot/eval_{modelled_function}_{col}.png")

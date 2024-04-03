@@ -152,7 +152,7 @@ def train_model(args, model, trainingparameters: dict):
 
 
 def main():
-    """Main function of this "gridsearch" for lack of a better term.
+    """Main function of the evaluation run.
     This function does the following:
         1. Parse the arguments containing the paths to training data (.wav files).
         2. Set the training parameters.
